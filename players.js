@@ -9,6 +9,7 @@ const mk = ([n, k, img]) => ({ n, r: R[k] || "", img });
 
 const elite = [
   ["العز", "att"],
+   ["سمجة", "rec"],
    ["فينوم", "med"],
    ["روليت", "att"],
    ["زاراكي", "eng"], ["INFR", "rec"], ["شهلة", "med"],
