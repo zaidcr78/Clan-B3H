@@ -1,7 +1,7 @@
 :root{--bg:#060c0e;--pn:#0d181b;--g1:#efe0bc;--g2:#b9a487;--g3:#7d6b4c;--ln:rgba(201,183,156,.22)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:Cairo,sans-serif;color:#d9d2c2;line-height:1.7;overflow-x:hidden;
+body{font-family:Cairo,sans-serif;color:#d9d2c2;line-height:1.7;overflow-x:hidden;overflow-x:clip;
 background:var(--bg)}
 a{color:inherit;text-decoration:none}
 .latin{font-family:Cinzel,serif}
@@ -21,10 +21,10 @@ h1,h2,h3,.btn{font-family:'Reem Kufi',Cairo,sans-serif;font-weight:700}
 .nav nav a{color:var(--g2);transition:color .25s}
 .nav nav a:hover{color:var(--g1)}
 
-.hero{text-align:center;padding:70px 20px 90px;background:radial-gradient(520px 420px at 50% 220px,rgba(201,183,156,.12),transparent),radial-gradient(900px 500px at 50% 0,rgba(19,56,53,.3),transparent)}
+.hero{text-align:center;overflow:hidden;padding:70px 20px 90px;background:radial-gradient(520px 420px at 50% 220px,rgba(201,183,156,.12),transparent),radial-gradient(900px 500px at 50% 0,rgba(19,56,53,.3),transparent)}
 .ring{position:relative;width:min(300px,70vw);aspect-ratio:1;margin:0 auto;border-radius:50%}
 .ring::before{content:"";position:absolute;inset:-7px;border-radius:50%;background:conic-gradient(var(--g3),var(--g1),var(--g3),transparent 55%,var(--g3));animation:spin 8s linear infinite;will-change:transform}
-.ring img{position:relative;width:100%;border-radius:50%;display:block}
+.ring img{position:relative;width:100%;height:auto;aspect-ratio:1;border-radius:50%;display:block}
 @keyframes spin{to{transform:rotate(360deg)}}
 .paused .shine,.paused .ring::before{animation-play-state:paused}
 h1{font-size:clamp(4.2rem,15vw,8.5rem);letter-spacing:.1em;line-height:1.1;margin-top:28px;font-family:Cinzel,serif;font-weight:800}
